@@ -89,6 +89,12 @@ public:
         }
         cout << endl;
     }
+    
+
+    void prism() {
+        vector<bool>isMst(V, false);
+        int src = 0;
+    }
 };
 
 int main() {
